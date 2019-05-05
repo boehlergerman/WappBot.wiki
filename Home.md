@@ -1,15 +1,17 @@
 Welcome to the WappBot wiki!
 
-WappBot es un bot creado para realizar respuesta automáticas en whatsapp web, el / los autores no se hacen responsable por su mal uso, el mismo fue creado para investigar las virtudes y desventajas de utilizar webPack.
+WappBot is a bot created to perform automatic response on whatsapp web, the / the authors are not responsible for its misuse, it was created to investigate the virtues and disadvantages of using webPack.
 
-WappBot se puede utilizar en dos modalidades.
+WappBot can be used in two ways.
 
-a) utilizando un browser normal y pegando el código contenido en el archivo de WappBot.js
+a) using a normal browser and pasting the code contained in the file WappBot.js
 
-para mas detalle:
+for more details:
 
-b) utilizando la extensión compatible unicamente con chrome, donde podrás utilizar una interfaz gráfica para configurar todo el funcionamiento del bot
+b) using the extension only compatible with chrome, where you can use a graphical interface to configure the entire operation of the bot
 
-para mas detalle:
+for more details:
 
-Espero que les sea útil
+I hope you find it useful
+
+Translated with www.DeepL.com/Translator
