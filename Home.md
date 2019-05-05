@@ -6,10 +6,11 @@ WappBot can be used in two ways.
 
 a) using a normal browser and pasting the code contained in the file WappBot.js
 
-for more details: [https://github.com/boehlergerman/WappBot/wiki/Use-without-extension](how to use wappbot without extension)
+for more details - WIKI:  [[how to use wappbot without extension|https://github.com/boehlergerman/WappBot/wiki/Use-without-extension]]
+
 
 b) using the extension only compatible with chrome, where you can use a graphical interface to configure the entire operation of the bot
 
-for more details:
+for more details - WIKI:  [[how to use it with extension|https://github.com/boehlergerman/WappBot/wiki/how-to-use-it-with-extension]]
 
 I hope you find it useful
