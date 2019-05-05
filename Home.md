@@ -13,5 +13,3 @@ b) using the extension only compatible with chrome, where you can use a graphica
 for more details:
 
 I hope you find it useful
-
-Translated with www.DeepL.com/Translator
